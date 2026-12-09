@@ -6,6 +6,8 @@ Can pretrained speech models distinguish dementia from healthy speech in short a
 
 ## Results
 
+![Six-condition comparison](figures/cs7357_conditions.png)
+
 Validation set: 46 samples (20 dementia, 26 no dementia), after reconciling missing audio files.
 
 | Condition | Accuracy | F1 | AUC | Dementia recall |
