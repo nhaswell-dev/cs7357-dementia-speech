@@ -1,0 +1,7 @@
+condition,name,model,spec_augment,waveform_augment,accuracy,f1,auc,precision,recall,dementia_recall,best_epoch
+1,wav2vec2 baseline,facebook/wav2vec2-base,False,False,0.7174,0.7136,0.6712,0.7162,0.7174,0.60,196
+2,wav2vec2 + SpecAugment,facebook/wav2vec2-base,True,False,0.6957,0.6968,0.7654,0.6915,0.6739,0.75,84
+3,HuBERT baseline,facebook/hubert-base-ls960,False,False,0.7609,0.7601,0.7962,0.7600,0.7609,0.70,84
+4,HuBERT + SpecAugment,facebook/hubert-base-ls960,True,False,0.6739,0.6747,0.8000,0.6761,0.6739,0.65,84
+5,HuBERT + all augmentation,facebook/hubert-base-ls960,True,True,0.5435,0.5446,0.6452,0.5462,0.5435,0.50,28
+6,WavLM base plus,microsoft/wavlm-base-plus,False,False,0.6739,0.6506,0.6933,0.6876,0.6739,0.40,112

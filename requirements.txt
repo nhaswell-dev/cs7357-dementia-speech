@@ -1,0 +1,12 @@
+torch
+torchaudio
+transformers
+datasets
+evaluate
+librosa
+torch-audiomentations
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
